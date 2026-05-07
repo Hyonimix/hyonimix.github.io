@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.hyonimix.shogaviewer",
+    "sha256_cert_fingerprints": ["0C:E4:85:92:0E:8F:4F:8A:D9:5F:0A:78:30:77:FE:AE:65:FA:59:9B:5A:48:96:E2:85:17:BB:DC:F0:7B:CC:69"]
+  }
+}]
